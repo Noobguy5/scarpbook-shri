@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="film reel">
+  <circle cx="60" cy="60" r="46" fill="none" stroke="#b5a8bf" stroke-width="2" stroke-opacity=".55"/>
+  <circle cx="60" cy="60" r="34" fill="#f4eee3" stroke="#c3b7cb" stroke-width="1.4" stroke-opacity=".7"/>
+  <g fill="#dcd3e4">
+    <circle cx="60" cy="34" r="7"/><circle cx="82" cy="47" r="7"/><circle cx="82" cy="73" r="7"/>
+    <circle cx="60" cy="86" r="7"/><circle cx="38" cy="73" r="7"/><circle cx="38" cy="47" r="7"/>
+  </g>
+  <circle cx="60" cy="60" r="8" fill="#cdc2d6"/>
+  <circle cx="60" cy="60" r="3" fill="#f4eee3"/>
+</svg>

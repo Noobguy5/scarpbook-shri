@@ -1,0 +1,322 @@
+/* ============================================================================
+   ANIMATIONS.CSS — keyframes, entrances, illustrations coming alive
+   Everything here is transform/opacity where possible, so it stays cheap.
+   ========================================================================== */
+
+/* --------------------------------------------------------- KEYFRAMES ----- */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes softIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes lbIn {
+  from { opacity: 0; transform: translateY(14px) scale(0.97); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes flutter {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(-4deg); }
+  25% { transform: translate3d(6px, -8px, 0) rotate(5deg); }
+  50% { transform: translate3d(-3px, -14px, 0) rotate(-6deg); }
+  75% { transform: translate3d(-8px, -5px, 0) rotate(3deg); }
+}
+
+@keyframes sway {
+  0%, 100% { transform: rotate(-4deg); }
+  50% { transform: rotate(5deg); }
+}
+
+@keyframes twinkle {
+  0%, 100% { opacity: 0.45; transform: scale(0.86) rotate(0deg); }
+  50% { opacity: 1; transform: scale(1.12) rotate(18deg); }
+}
+
+@keyframes slowSpin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes notePulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.14); }
+}
+
+@keyframes carets {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0; }
+}
+
+@keyframes bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-6px); }
+}
+
+@keyframes wiggle {
+  0% { transform: rotate(0deg) scale(1); }
+  20% { transform: rotate(-9deg) scale(1.06); }
+  40% { transform: rotate(8deg) scale(1.06); }
+  60% { transform: rotate(-5deg) scale(1.02); }
+  80% { transform: rotate(3deg) scale(1.01); }
+  100% { transform: rotate(0deg) scale(1); }
+}
+
+@keyframes bloom {
+  0% { transform: scale(0.4) rotate(-12deg); opacity: 0; }
+  60% { transform: scale(1.08) rotate(3deg); opacity: 1; }
+  100% { transform: scale(1) rotate(0deg); opacity: 1; }
+}
+
+@keyframes riseIn {
+  from { opacity: 0; transform: translateY(26px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes lidIn {
+  from { opacity: 0; transform: translateY(40px) scale(0.96); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes noteDrop {
+  0% { opacity: 0; transform: translateY(-22px) rotate(-6deg); }
+  70% { opacity: 1; transform: translateY(4px) rotate(1deg); }
+  100% { opacity: 1; transform: translateY(0) rotate(0.6deg); }
+}
+
+@keyframes cardIn {
+  0% { opacity: 0; transform: translateY(18px) rotateY(-24deg) scale(0.96); }
+  100% { opacity: 1; transform: translateY(0) rotateY(0deg) scale(1); }
+}
+
+@keyframes envDrop {
+  0% { opacity: 0; transform: translateY(-28px) rotate(-5deg) scale(0.94); }
+  65% { opacity: 1; transform: translateY(4px) rotate(1deg) scale(1.01); }
+  100% { opacity: 1; transform: translateY(0) rotate(0deg) scale(1); }
+}
+
+@keyframes reelIn {
+  0% { opacity: 0; transform: translateX(-26px) scale(0.97); }
+  100% { opacity: 1; transform: translateX(0) scale(1); }
+}
+
+@keyframes stripIn {
+  0% { opacity: 0; transform: translateX(40px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes unfoldIn {
+  0% { opacity: 0; transform: translateY(30px) rotateX(-14deg); }
+  100% { opacity: 1; transform: translateY(0) rotateX(0deg); }
+}
+
+@keyframes sheetUp {
+  0% { opacity: 0; transform: translateY(34px) scale(0.97); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes bloomArch {
+  0% { opacity: 0; transform: scale(0.88) translateY(18px); }
+  60% { opacity: 1; transform: scale(1.02) translateY(-2px); }
+  100% { opacity: 1; transform: scale(1) translateY(0); }
+}
+
+@keyframes copyIn {
+  0% { opacity: 0; transform: translateY(16px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes sparkOut {
+  0% { opacity: 0; transform: scale(0.2) translateY(0); }
+  25% { opacity: 1; }
+  100% { opacity: 0; transform: scale(1) translateY(-70px); }
+}
+
+@keyframes shimmer {
+  0% { background-position: -120% 0; }
+  100% { background-position: 220% 0; }
+}
+
+@keyframes pageLift {
+  0% { transform: perspective(1800px) rotateY(0deg); }
+  100% { transform: perspective(1800px) rotateY(-12deg); }
+}
+
+/* ----------------------------------------------- FLOATING STICKER PATHS --- */
+@keyframes driftA {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  50% { transform: translate3d(10px, -18px, 0) rotate(5deg); }
+}
+
+@keyframes driftB {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  50% { transform: translate3d(-13px, -13px, 0) rotate(-5deg); }
+}
+
+@keyframes driftC {
+  0%, 100% { transform: translate3d(0, 0, 0) rotate(0deg); }
+  50% { transform: translate3d(7px, -24px, 0) rotate(7deg); }
+}
+
+/* --------------------------------------------- STICKER / DECO WIGGLES --- */
+.sticker, .deco, .note-sticker, .note-doodle, .cover-floral, .cover-sticker,
+.arch-sticker, .arch-flower, .finale-deco, .card-icon {
+  cursor: pointer;
+}
+
+.is-wiggling { animation: wiggle 0.62s var(--ease-soft) both; }
+
+/* ------------------------------------------------------ COVER BLOOMING --- */
+.scene--cover .book-cover {
+  animation: lidIn 1.1s var(--ease-out) both;
+}
+
+.scene--cover .cover-kicker { animation: softIn 0.8s 0.25s var(--ease-out) both; }
+.scene--cover .cover-title-main { animation: riseIn 0.9s 0.32s var(--ease-out) both; }
+.scene--cover .cover-title-script { animation: riseIn 0.9s 0.42s var(--ease-out) both; }
+.scene--cover .cover-photo-wrap { animation: softIn 0.9s 0.5s var(--ease-out) both; }
+.scene--cover .cover-lede { animation: softIn 0.9s 0.6s var(--ease-out) both; }
+.scene--cover .btn--open { animation: softIn 0.9s 0.7s var(--ease-out) both; }
+.scene--cover .cover-foot { animation: softIn 0.9s 0.8s var(--ease-out) both; }
+.scene--cover .cover-hint { animation: fadeIn 1s 1.2s ease both; }
+
+.scene--cover .cover-floral--tl { animation: bloom 1.2s 0.5s var(--ease-back) both; }
+.scene--cover .cover-floral--br { animation: bloom 1.2s 0.65s var(--ease-back) both; }
+.scene--cover .cover-sticker { animation: bloom 1s 0.75s var(--ease-back) both, twinkle 6s 2s ease-in-out infinite; }
+
+/* ---------------------------------------------------- SCENE ENTRANCES ---- */
+.scene.is-entering .head > * { animation: riseIn 0.72s var(--ease-out) both; }
+.scene.is-entering .head > *:nth-child(1) { animation-delay: 0.02s; }
+.scene.is-entering .head > *:nth-child(2) { animation-delay: 0.1s; }
+.scene.is-entering .head > *:nth-child(3) { animation-delay: 0.18s; }
+
+/* 01 · intro — the note is set down on the desk, photos settle */
+.scene--intro.is-entering .intro-photos .polaroid:nth-child(1) { animation: noteDrop 0.9s 0.06s var(--ease-out) both; }
+.scene--intro.is-entering .intro-photos .polaroid:nth-child(2) { animation: noteDrop 0.9s 0.2s var(--ease-out) both; }
+.scene--intro.is-entering .note-card { animation: noteDrop 1s 0.12s var(--ease-out) both; }
+.scene--intro.is-entering .asides li { animation: softIn 0.7s var(--ease-out) both; }
+.scene--intro.is-entering .asides li:nth-child(1) { animation-delay: 0.42s; }
+.scene--intro.is-entering .asides li:nth-child(2) { animation-delay: 0.52s; }
+.scene--intro .note-sticker { animation: bob 5s 1.4s ease-in-out infinite; }
+
+/* 02 · collection — photos arrive one after another */
+.scene--collection.is-entering .tile {
+  animation: tileSettle 0.78s var(--ease-out) both;
+  animation-delay: calc(var(--i, 0) * 70ms);
+}
+
+@keyframes tileSettle {
+  0% { opacity: 0; transform: translateY(26px) scale(0.95) rotate(0deg); }
+  100% { opacity: 1; transform: translateY(0) scale(1) rotate(var(--rot, 0deg)); }
+}
+
+.scene--collection.is-entering .filter { animation: softIn 0.55s var(--ease-out) both; }
+.scene--collection.is-entering .filter:nth-child(1) { animation-delay: 0.04s; }
+.scene--collection.is-entering .filter:nth-child(2) { animation-delay: 0.1s; }
+.scene--collection.is-entering .filter:nth-child(3) { animation-delay: 0.16s; }
+.scene--collection.is-entering .filter:nth-child(4) { animation-delay: 0.22s; }
+
+.tile.is-hiding { opacity: 0 !important; animation: none !important; transform: scale(0.94) !important; }
+
+/* 03 · motion — the reel slides in, then the strip */
+.scene--motion.is-entering .film-frame { animation: reelIn 0.85s 0.05s var(--ease-out) both; }
+.scene--motion.is-entering .motion-aside { animation: softIn 0.8s 0.25s var(--ease-out) both; }
+.scene--motion.is-entering .filmstrip-shell { animation: stripIn 0.9s 0.2s var(--ease-out) both; }
+.scene--motion.is-entering .filmstrip .strip-item {
+  animation: softIn 0.6s var(--ease-out) both;
+  animation-delay: calc(0.3s + var(--i, 0) * 80ms);
+}
+
+/* 04 · appreciation — cards fan out in a flip */
+.scene--appreciate.is-entering .flip-card {
+  animation: cardIn 0.8s var(--ease-out) both;
+  animation-delay: calc(var(--i, 0) * 65ms);
+}
+
+/* 05 · remember — envelopes land on the desk */
+.scene--remember.is-entering .envelope {
+  animation: envDrop 0.9s var(--ease-out) both;
+  animation-delay: calc(var(--i, 0) * 90ms);
+}
+.scene--remember.is-entering .desk-extras .extra {
+  animation: softIn 0.6s var(--ease-out) both;
+  animation-delay: calc(0.4s + var(--i, 0) * 70ms);
+}
+
+/* 06 · letter — envelope unfolds up */
+.scene--letter.is-entering .sealed-envelope { animation: unfoldIn 0.9s 0.05s var(--ease-out) both; }
+.letter-open:not([hidden]) .letter-sheet { animation: sheetUp 0.85s var(--ease-out) both; }
+.letter-open:not([hidden]) .letter-photo { animation: sheetUp 0.85s 0.12s var(--ease-out) both; }
+
+/* 07 · finale — the arch blooms, copy follows */
+.scene--finale.is-entering .arch-wrap { animation: bloomArch 1s 0.05s var(--ease-out) both; }
+.scene--finale.is-entering .finale-copy > * { animation: copyIn 0.8s var(--ease-out) both; }
+.scene--finale.is-entering .finale-copy > *:nth-child(1) { animation-delay: 0.25s; }
+.scene--finale.is-entering .finale-copy > *:nth-child(2) { animation-delay: 0.32s; }
+.scene--finale.is-entering .finale-copy > *:nth-child(3) { animation-delay: 0.4s; }
+.scene--finale.is-entering .finale-copy > *:nth-child(4) { animation-delay: 0.47s; }
+.scene--finale.is-entering .finale-copy > *:nth-child(5) { animation-delay: 0.54s; }
+.scene--finale.is-entering .finale-copy > *:nth-child(6) { animation-delay: 0.62s; }
+.scene--finale.is-entering .finale-copy > *:nth-child(7) { animation-delay: 0.68s; }
+.scene--finale.is-entering .arch-flower--l { animation: bloom 1.1s 0.45s var(--ease-back) both; }
+.scene--finale.is-entering .arch-flower--r { animation: bloom 1.1s 0.6s var(--ease-back) both; }
+
+/* film strip thumbs */
+.strip-item { transition: transform 0.35s var(--ease-out), border-color 0.3s ease, background 0.3s ease, box-shadow 0.3s ease; }
+.strip-item:focus-visible { outline-offset: 3px; }
+
+/* revealed appreciation card gets a gentle glow */
+.flip-card.is-flipped .face--back { box-shadow: 0 26px 46px -28px rgba(150, 110, 130, 0.75); }
+
+/* envelope flap subtle hover lift */
+.envelope-btn:hover .env-flap { filter: drop-shadow(0 8px 10px rgba(140, 110, 130, 0.22)); }
+
+/* page edge shimmer on the book */
+.book-cover::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  background: linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, 0.55) 46%, transparent 58%);
+  background-size: 220% 100%;
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+.book:hover .book-cover::after { opacity: 0.55; animation: shimmer 2.6s ease-in-out infinite; }
+
+/* reduced motion ------------------------------------------------------------ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .deco--butterfly, .reel-spin, .cover-sticker, .note-sticker,
+  .arch-flower, .finale-deco--butterfly, .appreciate-foot img { animation: none !important; }
+  .book.is-open .book-cover { transform: none; opacity: 0; }
+  .tile { transform: none !important; }
+  .floaty { animation: none !important; }
+  .sticker-row img, .scene-sticker { transition: none !important; }
+}
+
+/* pause decorations when the tab is hidden (class added by app.js) */
+body.is-hidden-decor .deco--butterfly,
+body.is-hidden-decor .reel-spin,
+body.is-hidden-decor .cover-sticker,
+body.is-hidden-decor .note-sticker,
+body.is-hidden-decor .arch-sticker,
+body.is-hidden-decor .arch-flower,
+body.is-hidden-decor .finale-deco,
+body.is-hidden-decor .appreciate-foot img,
+body.is-hidden-decor .scene--cover .book-cover,
+body.is-hidden-decor .floaty {
+  animation-play-state: paused !important;
+}

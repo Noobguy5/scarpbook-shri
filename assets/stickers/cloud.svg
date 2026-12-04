@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 90" role="img" aria-label="cloud sticker">
+  <path d="M40 76c-16 0-28-10-28-23S24 30 40 30c3-12 14-20 27-20 15 0 26 9 29 22 14 0 24 9 24 22s-11 22-26 22z" fill="#f5f8fd" stroke="#cfdaea" stroke-width="2"/>
+  <g fill="#dfe9f6" fill-opacity=".8">
+    <circle cx="52" cy="52" r="3"/><circle cx="70" cy="52" r="3"/>
+  </g>
+  <path d="M54 62c5 5 14 5 19 0" stroke="#cfdaea" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="daisy flower">
+  <g fill="#fffdf8" stroke="#d9cbd6" stroke-width="1.1" stroke-opacity=".9">
+    <ellipse cx="60" cy="30" rx="10" ry="20"/>
+    <ellipse cx="60" cy="30" rx="10" ry="20" transform="rotate(45 60 60)"/>
+    <ellipse cx="60" cy="30" rx="10" ry="20" transform="rotate(90 60 60)"/>
+    <ellipse cx="60" cy="30" rx="10" ry="20" transform="rotate(135 60 60)"/>
+    <ellipse cx="60" cy="30" rx="10" ry="20" transform="rotate(180 60 60)"/>
+    <ellipse cx="60" cy="30" rx="10" ry="20" transform="rotate(225 60 60)"/>
+    <ellipse cx="60" cy="30" rx="10" ry="20" transform="rotate(270 60 60)"/>
+    <ellipse cx="60" cy="30" rx="10" ry="20" transform="rotate(315 60 60)"/>
+  </g>
+  <circle cx="60" cy="60" r="14" fill="#f6e2b8" stroke="#ddc59a" stroke-width="1.2"/>
+  <g fill="#ddc59a" fill-opacity=".55">
+    <circle cx="55" cy="57" r="1.7"/><circle cx="65" cy="58" r="1.7"/><circle cx="60" cy="65" r="1.7"/>
+  </g>
+</svg>

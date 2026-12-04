@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="sun sticker">
+  <g stroke="#e7cf9d" stroke-width="3" stroke-linecap="round">
+    <path d="M60 6v12M60 102v12M6 60h12M102 60h12M22 22l9 9M89 89l9 9M98 22l-9 9M31 89l-9 9"/>
+  </g>
+  <circle cx="60" cy="60" r="30" fill="#fdf0cd" stroke="#e9d2a2" stroke-width="2"/>
+  <circle cx="50" cy="56" r="3.4" fill="#a8926f"/><circle cx="70" cy="56" r="3.4" fill="#a8926f"/>
+  <path d="M50 67c3 6 17 6 20 0" stroke="#a8926f" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+</svg>

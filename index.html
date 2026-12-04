@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#fbf7f0">
+<meta name="description" content="A little handmade scrapbook of photos, videos and notes. Made for one person in particular.">
+<title>A Little World Made for You</title>
+<link rel="icon" href="assets/illustrations/daisy.svg" type="image/svg+xml">
+
+<link rel="preload" href="assets/fonts/playfair-display-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/nunito-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/animations.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body class="is-booting">
+
+<!-- paper grain over everything, very subtle -->
+<div class="grain" aria-hidden="true"></div>
+<div class="edge-glow" aria-hidden="true"></div>
+<div class="floaties" id="floaties" aria-hidden="true"></div>
+<div class="floaties floaties--front" id="floatiesFront" aria-hidden="true"></div>
+
+<!-- ═══════════════════════════════════════════════════════════ CHROME ═══ -->
+<header class="chrome" id="chrome">
+  <div class="progress-rail" aria-hidden="true">
+    <span class="progress-fill" id="progressFill"></span>
+  </div>
+  <div class="chrome-row">
+    <button class="chrome-brand" id="brandHome" type="button" title="back to the cover" aria-label="back to the cover">
+      <span class="brand-dot" aria-hidden="true"></span>
+      <span>a little world, for you</span>
+    </button>
+    <div class="chrome-actions">
+      <button class="chip-btn" id="musicBtn" type="button" aria-pressed="false">
+        <span class="chip-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 18V6l10-2v12"/><circle cx="6.5" cy="18" r="2.6"/><circle cx="16.5" cy="16" r="2.6"/>
+          </svg>
+        </span>
+        <span class="chip-label" id="musicLabel">music off</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ═══════════════════════════════════════════════════════════ STAGE ═══ -->
+<main class="stage" id="stage">
+
+  <!-- ─────────────────────────────────────────────── 00 · COVER ──────── -->
+  <section class="scene scene--cover is-active" id="scene-0" data-scene="0" data-name="Cover" data-transition="cover" aria-label="Cover">
+    <div class="cover-stage">
+      <div class="book" id="book">
+        <div class="book-pages" aria-hidden="true"></div>
+        <div class="book-inside" aria-hidden="true">
+          <div class="inside-paper">
+            <p class="inside-script">page one is waiting →</p>
+            <img class="inside-flower" src="assets/illustrations/daisy.svg" alt="">
+          </div>
+        </div>
+
+        <div class="book-cover" id="bookCover">
+          <div class="cover-spine" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div class="cover-ribbon" aria-hidden="true"></div>
+
+          <div class="cover-inner">
+            <p class="cover-kicker" data-text="cover.kicker"></p>
+
+            <h1 class="cover-title">
+              <span class="cover-title-main" data-text="cover.titleLine1"></span>
+              <span class="cover-title-script" data-text="cover.titleScript"></span>
+            </h1>
+
+            <div class="cover-photo-wrap">
+              <figure class="polaroid polaroid--hero">
+                <div class="photo-slot" data-photo-path="cover.photo" data-slot="cover"></div>
+                <figcaption data-text="cover.photoCaption"></figcaption>
+              </figure>
+              <img class="deco deco--bow" src="assets/illustrations/bow.svg" alt="" aria-hidden="true">
+              <img class="deco deco--butterfly" src="assets/illustrations/butterfly.svg" alt="" aria-hidden="true">
+              <img class="deco deco--spark" src="assets/illustrations/sparkle.svg" alt="" aria-hidden="true">
+            </div>
+
+            <p class="cover-lede" data-text="cover.lede"></p>
+
+            <button class="btn btn--primary btn--open" id="openBtn" type="button">
+              <span data-text="cover.cta"></span>
+            </button>
+
+            <button class="resume-link" id="resumeLink" type="button" hidden>
+              <span data-text="cover.resume"></span>
+            </button>
+
+            <p class="cover-foot" data-text="cover.foot"></p>
+          </div>
+
+          <img class="cover-floral cover-floral--tl" src="assets/illustrations/daisy.svg" alt="" aria-hidden="true">
+          <img class="cover-floral cover-floral--br" src="assets/illustrations/tulip.svg" alt="" aria-hidden="true">
+          <img class="cover-sticker" src="assets/stickers/star.svg" alt="" aria-hidden="true">
+        </div>
+      </div>
+
+      <img class="scene-sticker cover-peek cover-peek--teddy" src="assets/stickers/emoji/teddy-bear.svg" alt="" aria-hidden="true">
+      <img class="scene-sticker cover-peek cover-peek--cat" src="assets/stickers/emoji/cat-face.svg" alt="" aria-hidden="true">
+
+      <p class="cover-hint" aria-hidden="true">psst — press the button 👀</p>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────────── 01 · INTRODUCTION ───── -->
+  <section class="scene scene--intro" id="scene-1" data-scene="1" data-name="Hello" data-transition="lift" aria-label="A little introduction">
+    <div class="scene-scroll">
+      <div class="scene-inner">
+        <header class="head head--left">
+          <p class="eyebrow" data-text="intro.eyebrow"></p>
+          <h2 class="h2" data-text="intro.heading"></h2>
+        </header>
+
+        <div class="intro-layout">
+          <div class="intro-photos" id="introPhotos"></div>
+
+          <article class="paper-card note-card">
+            <span class="tape tape--top" aria-hidden="true"></span>
+            <div class="note-text" data-list="intro.paragraphs"></div>
+            <p class="note-sign" data-text="intro.signoff"></p>
+            <img class="note-sticker" src="assets/stickers/smiley.svg" alt="" aria-hidden="true">
+            <img class="note-doodle" src="assets/illustrations/sparkle.svg" alt="" aria-hidden="true">
+            <img class="scene-sticker note-teddy" src="assets/stickers/emoji/teddy-bear.svg" alt="" aria-hidden="true">
+          </article>
+        </div>
+
+        <ul class="asides" id="introNotes"></ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────────────────── 02 · MEMORY COLLECTION ────── -->
+  <section class="scene scene--collection" id="scene-2" data-scene="2" data-name="Photos" data-transition="scatter" aria-label="The memory collection">
+    <div class="scene-scroll">
+      <div class="scene-inner scene-inner--wide">
+        <header class="head head--center">
+          <p class="eyebrow" data-text="collection.eyebrow"></p>
+          <h2 class="h2" data-text="collection.heading"></h2>
+          <p class="lede" data-text="collection.sub"></p>
+        </header>
+
+        <div class="filters" id="photoFilters" role="group" aria-label="Filter photos"></div>
+
+        <div class="scrapbook" id="scrapbook"></div>
+
+        <p class="scrapbook-foot">
+          <span class="foot-spark" aria-hidden="true">✦</span>
+          <span id="photoCount"></span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────── 03 · MOMENTS IN MOTION ─── -->
+  <section class="scene scene--motion" id="scene-3" data-scene="3" data-name="Videos" data-transition="reel" aria-label="Moments in motion">
+    <div class="scene-scroll">
+      <div class="scene-inner scene-inner--wide">
+        <header class="head head--left">
+          <p class="eyebrow" data-text="motion.eyebrow"></p>
+          <h2 class="h2" data-text="motion.heading"></h2>
+          <p class="lede" data-text="motion.sub"></p>
+        </header>
+
+        <div class="motion-layout">
+          <div class="featured-slot" id="featuredVideo"></div>
+
+          <aside class="motion-aside">
+            <img class="reel-spin" src="assets/illustrations/film-reel.svg" alt="" aria-hidden="true">
+            <p class="aside-script">the full collection ↓</p>
+            <p class="aside-note">no autoplay, I promise. press play when you're ready 🎬</p>
+          </aside>
+        </div>
+
+        <div class="filmstrip-shell">
+          <div class="filmstrip" id="filmstrip" aria-label="Video collection"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ────────────────────────────────────── 04 · APPRECIATION CARDS ─── -->
+  <section class="scene scene--appreciate" id="scene-4" data-scene="4" data-name="Appreciation" data-transition="flip" aria-label="Things I appreciate about you">
+    <div class="scene-scroll">
+      <div class="scene-inner scene-inner--wide">
+        <header class="head head--center">
+          <p class="eyebrow" data-text="appreciate.eyebrow"></p>
+          <h2 class="h2" data-text="appreciate.heading"></h2>
+          <p class="lede" data-text="appreciate.sub"></p>
+        </header>
+
+        <div class="sticker-row" aria-hidden="true">
+          <img src="assets/stickers/emoji/teddy-bear.svg" alt="">
+          <img src="assets/stickers/emoji/cat-face.svg" alt="">
+          <img src="assets/stickers/emoji/sparkling-heart.svg" alt="">
+          <img src="assets/stickers/emoji/cherry-blossom.svg" alt="">
+        </div>
+
+        <div class="appreciate-grid" id="appreciateGrid"></div>
+
+        <p class="appreciate-foot" id="appreciateFoot" hidden>
+          <img src="assets/stickers/flower.svg" alt="" aria-hidden="true">
+          <span data-text="ui.seenAll"></span>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─────────────────────────────────────── 05 · LITTLE THINGS I REMEMBER -->
+  <section class="scene scene--remember" id="scene-5" data-scene="5" data-name="Remember" data-transition="drop" aria-label="Little things I remember">
+    <div class="scene-scroll">
+      <div class="scene-inner scene-inner--wide">
+        <header class="head head--left">
+          <p class="eyebrow" data-text="remember.eyebrow"></p>
+          <h2 class="h2" data-text="remember.heading"></h2>
+          <p class="lede" data-text="remember.sub"></p>
+        </header>
+
+        <div class="desk">
+          <div class="desk-lines" aria-hidden="true"></div>
+          <img class="scene-sticker desk-paw" src="assets/stickers/emoji/paw-prints.svg" alt="" aria-hidden="true">
+          <div class="envelopes" id="envelopeRow"></div>
+          <div class="desk-extras" id="deskExtras"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ───────────────────────────────────────────── 06 · THE LETTER ───── -->
+  <section class="scene scene--letter" id="scene-6" data-scene="6" data-name="Letter" data-transition="unfold" aria-label="A message for you">
+    <div class="scene-scroll">
+      <div class="scene-inner scene-inner--letter">
+        <header class="head head--center">
+          <p class="eyebrow" data-text="letter.eyebrow"></p>
+          <h2 class="h2" data-text="letter.heading"></h2>
+        </header>
+
+        <div class="letter-stage" id="letterStage">
+          <button class="sealed-envelope" id="sealedEnvelope" type="button">
+            <span class="seal-flap" aria-hidden="true"></span>
+            <span class="seal-body">
+              <img class="seal-bow" src="assets/illustrations/bow.svg" alt="" aria-hidden="true">
+              <span class="seal-label" data-text="letter.envelopeLabel"></span>
+              <span class="seal-line">for you — open carefully 😌</span>
+            </span>
+            <span class="seal-shadow" aria-hidden="true"></span>
+          </button>
+
+          <div class="letter-open" id="letterOpen" hidden>
+            <article class="letter-sheet">
+              <div class="sheet-holes" aria-hidden="true"><span></span><span></span><span></span></div>
+              <p class="letter-to" data-text="letter.to"></p>
+              <div class="letter-body" id="letterBody" aria-live="polite"></div>
+              <div class="letter-sign" id="letterSign">
+                <span class="sig-script" data-text="letter.signoff"></span>
+                <span class="sig-date" data-text="letter.dateLine"></span>
+              </div>
+              <div class="letter-tools">
+                <button class="btn btn--small" id="skipTyping" type="button" data-text="letter.skip"></button>
+                <button class="btn btn--small btn--ghost" id="replayTyping" type="button" data-text="letter.replay" hidden></button>
+              </div>
+              <img class="sheet-flower" src="assets/illustrations/daisy.svg" alt="" aria-hidden="true">
+            </article>
+
+            <figure class="letter-photo polaroid">
+              <span class="tape tape--corner" aria-hidden="true"></span>
+              <div class="photo-slot" data-photo-path="letter.photo"></div>
+              <figcaption data-text="letter.photoCaption"></figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ────────────────────────────────────────────── 07 · FINAL PAGE ──── -->
+  <section class="scene scene--finale" id="scene-7" data-scene="7" data-name="The End" data-transition="bloom" aria-label="The final page">
+    <div class="scene-scroll">
+      <div class="scene-inner scene-inner--finale">
+        <div class="finale-stage">
+          <div class="arch-wrap">
+            <div class="arch">
+              <div class="photo-slot" data-photo-path="finale.photo"></div>
+            </div>
+            <img class="arch-flower arch-flower--l" src="assets/illustrations/tulip.svg" alt="" aria-hidden="true">
+            <img class="arch-flower arch-flower--r" src="assets/illustrations/daisy.svg" alt="" aria-hidden="true">
+            <img class="arch-sticker" src="assets/stickers/sun.svg" alt="" aria-hidden="true">
+            <p class="arch-caption" data-text="finale.photoCaption"></p>
+          </div>
+
+          <div class="finale-copy">
+            <p class="eyebrow" data-text="finale.eyebrow"></p>
+            <h2 class="h2 h2--finale" data-text="finale.heading"></h2>
+            <p class="finale-message" data-text="finale.message"></p>
+            <p class="finale-ps" data-text="finale.ps"></p>
+            <p class="signature" data-text="finale.signature"></p>
+            <button class="btn btn--primary" id="replayBtn" type="button">
+              <span data-text="finale.replay"></span>
+            </button>
+            <p class="finale-hint" data-text="finale.replayHint"></p>
+
+            <div class="sticker-row sticker-row--finale" aria-hidden="true">
+              <img src="assets/stickers/emoji/teddy-bear.svg" alt="">
+              <img src="assets/stickers/emoji/cat-face.svg" alt="">
+              <img src="assets/stickers/emoji/two-hearts.svg" alt="">
+              <img src="assets/stickers/emoji/blossom.svg" alt="">
+            </div>
+          </div>
+
+          <img class="finale-deco finale-deco--butterfly" src="assets/illustrations/butterfly.svg" alt="" aria-hidden="true">
+          <img class="finale-deco finale-deco--bow" src="assets/illustrations/bow.svg" alt="" aria-hidden="true">
+          <div class="spark-field" id="sparkField" aria-hidden="true"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ══════════════════════════════════════════════════════════ JOURNEY ═══ -->
+<nav class="journey" id="journey" aria-label="Journal navigation">
+  <button class="nav-arrow" id="prevBtn" type="button" aria-label="previous section">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+
+  <div class="journey-middle">
+    <ol class="dots" id="dots"></ol>
+    <span class="journey-label" id="journeyLabel">Cover</span>
+  </div>
+
+  <button class="nav-arrow" id="nextBtn" type="button" aria-label="next section">
+    <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+</nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<!-- ═════════════════════════════════════════════════════════ LIGHTBOX ═══ -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+  <div class="lightbox-backdrop" id="lbBackdrop"></div>
+  <button class="lb-close" id="lbClose" type="button" aria-label="close photo viewer">✕</button>
+
+  <button class="lb-arrow lb-arrow--prev" id="lbPrev" type="button" aria-label="previous photo">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+  </button>
+
+  <figure class="lb-figure" id="lbFigure">
+    <div class="lb-frame">
+      <img id="lbImage" alt="">
+      <div class="lb-placeholder" id="lbPlaceholder" hidden></div>
+    </div>
+    <figcaption class="lb-caption">
+      <span class="lb-caption-text" id="lbCaption"></span>
+      <span class="lb-date" id="lbDate"></span>
+    </figcaption>
+  </figure>
+
+  <button class="lb-arrow lb-arrow--next" id="lbNext" type="button" aria-label="next photo">
+    <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg>
+  </button>
+
+  <p class="lb-counter" id="lbCounter">1 / 9</p>
+</div>
+
+<script src="js/content.js"></script>
+<script src="js/media.js"></script>
+<script src="js/interactions.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
